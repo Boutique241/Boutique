@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOUTIQUE - Crée ta boutique en ligne</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#111;color:#fff;text-align:center}
+header{background:linear-gradient(135deg,#d4af37,#111);padding:35px 15px}
+h1{margin:0;font-size:36px;letter-spacing:2px}
+.slogan{font-size:17px;margin-top:10px}
+.section{padding:20px 15px;max-width:500px;margin:auto}
+.card{background:#1e1e1e;border:1px solid #d4af37;border-radius:20px;padding:20px;margin:15px 0;text-align:left}
+.price{font-size:28px;font-weight:bold;color:#d4af37}
+.btn{display:block;background:#25D366;color:#fff;text-decoration:none;padding:16px;border-radius:30px;font-size:17px;font-weight:bold;margin-top:15px;text-align:center}
+footer{padding:20px;color:#aaa;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>BOUTIQUE</h1>
+<p class="slogan">💥 On crée ta boutique en ligne 💥<br>Tes clients commandent sur ton WhatsApp</p>
+</header>
+
+<div class="section">
+<p>Tu vends à Libreville et tu veux une meilleure clientèle ?<br>
+Arrête de vendre seulement en statut. Aie TA PROPRE BOUTIQUE !</p>
+
+<div class="card">
+<h2>🟢 Création Boutique - Par mois</h2>
+<div class="price">8.000 FCFA / mois</div>
+<p>On crée ta boutique en ligne et on s'occupe de tout. Tes photos, tes prix, ton WhatsApp. Idéal pour commencer petit.</p>
+<a class="btn" href="https://wa.me/24174005314?text=Bonjour%20BOUTIQUE%2C%20je%20veux%20la%20formule%208.000F%20par%20mois">💬 Je veux cette formule</a>
+</div>
+
+<div class="card">
+<h2>🟡 Création Boutique - Paiement unique</h2>
+<div class="price">15.000 FCFA</div>
+<p>Tu payes une seule fois, ta boutique est à toi pour toujours. Plus de paiement par mois.</p>
+<a class="btn" href="https://wa.me/24174005314?text=Bonjour%20BOUTIQUE%2C%20je%20veux%20la%20formule%2015.000F%20une%20seule%20fois">💬 Je veux cette formule</a>
+</div>
+
+<p>✅ Vêtements ✅ Montres ✅ Cosmétiques<br>✅ Mèches ✅ Nourriture ✅ Et plus</p>
+<a class="btn" href="https://wa.me/24174005314?text=Bonjour%20BOUTIQUE%2C%20je%20veux%20cr%C3%A9er%20ma%20boutique%20en%20ligne">📲 Écrire sur WhatsApp : 074 00 53 14</a>
+</div>
+
+<footer>© BOUTIQUE - Libreville, Gabon - 074 00 53 14</footer>
+</body>
+</html>
